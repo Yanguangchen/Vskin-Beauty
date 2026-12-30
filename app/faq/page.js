@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import { TRIAL_PRICE_FROM, formatPrice } from "../../lib/menuData";
 
 const faqs = [
   {
@@ -41,7 +42,7 @@ const faqs = [
   {
     question: "How much does a first-time trial cost?",
     answer:
-      "First-time trial sessions start from $158. We believe premium, scientifically safe aesthetic care should be accessible. There are no hidden fees — pricing is fully transparent before you commit to any treatment.",
+      `First-time trial sessions start from ${formatPrice(TRIAL_PRICE_FROM)}. We believe premium, scientifically safe aesthetic care should be accessible. There are no hidden fees — pricing is fully transparent before you commit to any treatment.`,
   },
   {
     question: "Where is VSkin located?",
