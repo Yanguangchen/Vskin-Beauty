@@ -23,7 +23,7 @@ function NavBar() {
     borderRadius: "100px",
     backdropFilter: "blur(16px)",
     WebkitBackdropFilter: "blur(16px)",
-    background: "rgba(245, 245, 247, 0.72)",
+    background: "rgba(248, 246, 251, 0.92)",
     border: "1px solid rgba(255, 255, 255, 0.6)",
     boxShadow: "0 4px 24px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.04)",
     padding: "0.5rem 1.25rem 0.5rem 0.75rem",

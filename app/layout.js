@@ -171,11 +171,6 @@ export default function RootLayout({ children }) {
           src="https://cdnjs.cloudflare.com/ajax/libs/iframe-resizer/4.2.10/iframeResizer.min.js"
         ></script>
         <script
-          type="module"
-          src="https://unpkg.com/@splinetool/viewer@1.9.54/build/spline-viewer.js"
-          async
-        ></script>
-        <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />

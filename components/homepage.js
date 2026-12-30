@@ -1,9 +1,9 @@
 "use client";
 
 import React, { Suspense, lazy } from "react";
+import VJetStory from "./vjetStory";
 
 // Lazy load components
-const SpliceElement = lazy(() => import("./splice"));
 const Listings = lazy(() => import("./listings"));
 const Contactparent = lazy(() => import("./contactParent"));
 const Socials = lazy(() => import("./socials"));
@@ -54,9 +54,8 @@ function Homepage() {
         <Announcement />
       </Suspense> */}
 
-      <Suspense fallback={<Loading />}>
-        <SpliceElement />
-      </Suspense>
+      {/* Imported directly, so the h1 is in the first HTML the server sends */}
+      <VJetStory />
 
       <Suspense fallback={<Loading />}>
         <AboutSection />

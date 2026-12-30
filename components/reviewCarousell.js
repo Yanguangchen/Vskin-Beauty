@@ -3,7 +3,8 @@ var React = require("react");
 // Style objects
 const carouselContainerStyle = {
   position: "relative",
-  maxWidth: "1000px",
+  // Leaves room for the arrows, which hang 20px outside the card
+  maxWidth: "min(1000px, calc(100% - 48px))",
   margin: "0 auto",
 };
 
