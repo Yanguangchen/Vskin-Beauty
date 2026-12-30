@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { TRIAL_PRICE_FROM, formatPrice } from "../lib/menuData";
 
 const Card = ({ title, description }) => {
   const [isHovered, setIsHovered] = useState(false);
@@ -213,7 +214,7 @@ const AboutSection = () => {
         />
         <Card
           title="Affordable Pricing"
-          description="Transparent prices with no hidden fees—experience premium services starting at just $158 for first-time trials."
+          description={`Transparent prices with no hidden fees—experience premium services starting at just ${formatPrice(TRIAL_PRICE_FROM)} for first-time trials.`}
         />
       </div>
     </div>

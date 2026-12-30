@@ -17,26 +17,8 @@ body {
   background: linear-gradient(135deg, #f8f8f8, #e8e8e8);
 }
 
-.title1 {
-  font-family: Quicksand, sans-serif;
-  color: black;
-  margin: 0;
-  padding-top: 2%;
-  padding-bottom: 2%;
-  text-align: center;
-  /* Neumorphic text styling */
-  text-shadow: 
-    2px 2px 4px rgba(0, 0, 0, 0.1),
-    -2px -2px 4px rgba(255, 255, 255, 0.9);
-}
-
 @media (max-width: 430px) {
   h1 {
     font-size: 150% !important;
-  }
-
-  .splineContainer {
-    width: 100% !important;
-    height: 300px !important;
   }
 }

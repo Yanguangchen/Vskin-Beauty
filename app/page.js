@@ -8,9 +8,6 @@ export const metadata = {
 export default function HomePage() {
   return (
     <main>
-      <div className="title1">
-        <h1>Welcome to the world of VSkin Beauty & Slimming</h1>
-      </div>
       <script
         async
         src="https://cdn.botpress.cloud/webchat/v2.2/inject.js"
